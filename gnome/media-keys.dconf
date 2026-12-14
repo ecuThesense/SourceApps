@@ -18,7 +18,7 @@ name='Terminal'
 
 [custom-keybindings/custom1]
 binding='<Shift><Super>f'
-command='bash -c "gnome-terminal -e ~/SourceApps/gnome/file-picker.sh"'
+command='bash -c "gnome-terminal -e ~/Projects/SourceApps/gnome/file-picker.sh"'
 name='File-Picker'
 
 [custom-keybindings/custom10]
@@ -27,7 +27,7 @@ name='fzf search'
 
 [custom-keybindings/custom11]
 binding='<Super>f'
-command='bash -c "gnome-terminal -e ~/SourceApps/gnome/app-picker.sh"'
+command='bash -c "gnome-terminal -e ~/Projects/SourceApps/gnome/app-picker.sh"'
 name='App-Picker'
 
 [custom-keybindings/custom14]
@@ -47,12 +47,12 @@ name='Gradia'
 
 [custom-keybindings/custom4]
 binding='<Super>m'
-command='gnome-terminal --maximize -e nvim'
-name='Launch Vim'
+command='emacs'
+name='Launch Emacs'
 
 [custom-keybindings/custom5]
 binding='<Super>i'
-command='bash -c "$HOME/SourceApps/gnome/gnome-manmenu.sh"'
+command='bash -c "$HOME/Projects/SourceApps/gnome/gnome-manmenu.sh"'
 name='Manpages'
 
 [custom-keybindings/custom6]
@@ -62,12 +62,12 @@ name='Resources'
 
 [custom-keybindings/custom7]
 binding='<Shift><Super>e'
-command='bash -c "gnome-terminal -e ~/SourceApps/gnome/command-run.sh"'
+command='bash -c "gnome-terminal -e ~/Projects/SourceApps/gnome/command-run.sh"'
 name='Command Run'
 
 [custom-keybindings/custom8]
 binding='<Super>b'
-command='bash -c "$HOME/SourceApps/gnome/gnome-browser-launch.sh"'
+command='bash -c "$HOME/Projects/SourceApps/gnome/gnome-browser-launch.sh"'
 name='Browser Search'
 
 [custom-keybindings/custom9]

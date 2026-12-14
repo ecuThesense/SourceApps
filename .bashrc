@@ -335,11 +335,15 @@ alias update='doas apt update && doas apt upgrade -y && doas apt full-upgrade -y
 alias ll='ls -lha --color=auto'
 alias ls='ls --color=auto'
 alias bin-check='cd ~/.local/bin/'
-alias app-picker='~/SourceApps/gnome/app-picker.sh'
-alias file-picker='~/SourceApps/gnome/file-picker.sh'
+alias app-picker='~/Projects/SourceApps/gnome/app-picker.sh'
+alias file-picker='~/Projects/SourceApps/gnome/file-picker.sh'
 alias wttr='curl wttr.in/Berlin'
 
-alias git-push-all='git add . && git commit -m "fix" && git push'
+# alias git-push-all='git add . && git commit -m "fix" && git push'
+
+gp() {
+  git add . && git commit -m "$*" && git push
+}
 
 # bin-import() {
 #   find "$(realpath "${1:-.}")" -maxdepth 1 -type f -executable -exec sh -c 'for f; do n=${f##*/}; ln -sfnv "$f" ~/.local/bin/"${n%.[A-Za-z]*}"; done' _ {} +
@@ -355,7 +359,7 @@ bin-import() {
 }
 
 cmc() {
-  "$HOME/SourceApps/gnome/command-run.sh" "$@"
+  "$HOME/Projects/SourceApps/gnome/command-run.sh" "$@"
 }
 
 if [ -f ~/.bash_aliases ]; then
@@ -384,8 +388,8 @@ if [[ ! ${__FZF_BASE_OPTS+x} ]]; then
   __FZF_BASE_OPTS=${FZF_DEFAULT_OPTS-}
 fi
 
-export EDITOR=nvim
-export VISUAL=nvim
-export NNN_OPENER=nvim
+export EDITOR="emacs -nw"
+export VISUAL="emacs -nw"
+export NNN_OPENER="emacs -nw"
 # ~/SourceApps/starship-accent
 # eval "$(starship init bash)"

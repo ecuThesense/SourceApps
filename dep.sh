@@ -5,31 +5,23 @@
 # chmod 0400 /etc/doas.conf
 # apt purge sudo && apt autoremove -y
 doas apt update && doas apt upgrade -y && doas apt full-upgrade -y && doas apt autoremove -y
-doas apt install git fzf firefox-esr thunderbird gimp libreoffice timeshift htop imagemagick ffmpeg mat2 secrets celluloid foomatic-db cups cups-pk-helper curl wl-clipboard make clang cmake ninja-build rustup meson just tealdeer vrms wget manpages man-db laptop-detect golang-go gnupg gcc mc converseen flameshot
-doas apt install ripgrep fd-find luarocks lazygit python3-pynvim
+doas apt install git fzf firefox-esr thunderbird gimp libreoffice timeshift htop imagemagick ffmpeg mat2 metadata-cleaner secrets celluloid foomatic-db cups cups-pk-helper curl wl-clipboard make clang cmake ninja-build rustup meson just tealdeer wget manpages man-db laptop-detect golang-go gnupg gcc mc converseen emacs gnome-multi-writer
+doas apt install ripgrep fd-find
 # doas apt purge foot-terminfo gnome-software-plugin-flatpak flatpak -y && doas apt autoremove -y
 
-cp ~/SourceApps/.bashrc ~/.bashrc
-cp -r ~/SourceApps/AdwaitaMono/ ~/.local/share/fonts/
+cp ~/Projects/SourceApps/.bashrc ~/.bashrc
+cp -r ~/Projects/SourceApps/AdwaitaMono/ ~/.local/share/fonts/
 #rm -rf ~/.config/alacritty/
 #cp -r ~/SourceApps/alacritty/ ~/.config/
 fc-cache -fv
-cp -r ~/SourceApps/Templates/ ~/
-exec ~/SourceApps/gnome/keybindings-import.sh
-exec ~/SourceApps/neovim/install.sh
-doas exec ~/SourceApps/Vimix-Grub/install.sh
+cp -r ~/Projects/SourceApps/Templates/ ~/
+exec ~/Projects/SourceApps/gnome/keybindings-import.sh
+exec ~/Projects/SourceApps/neovim/install.sh
+doas exec ~/Projects/SourceApps/Vimix-Grub/install.sh
 
 mkdir -p ~/apps/
-curl -L -o ~/.local/bin/nvim https://github.com/neovim/neovim/releases/latest/download/nvim-linux-x86_64.appimage
-curl -L -o ~/.local/bin/pdf-tricks https://github.com/pkgforge-dev/PDF-Tricks-AppImage/releases/download/0.4.1-2%402026-10-22_1792689058/PDF_Tricks-0.4.1-2-anylinux-x86_64.AppImage
-curl -L -o ~/.local/bin/eyedropper https://github.com/pkgforge-dev/Eyedropper-AppImage/releases/download/2.2.1-1%402026-10-22_1792689101/Eyedropper-2.2.1-1-anylinux-x86_64.AppImage
-curl -L -o ~/.local/bin/jan https://github.com/janhq/jan/releases/download/v0.8.7/Jan_0.8.7_amd64.AppImage
 curl -L -o ~/.local/bin/gradia https://github.com/pkgforge-dev/Gradia-AppImage/releases/download/1.13.0%402026-10-22_1792688704/Gradia-1.13.0-anylinux-x86_64.AppImage
 curl -L -o ~/.local/bin/impression https://github.com/pkgforge-dev/Impression-AppImage/releases/download/3.8.0-1%402026-10-22_1792689451/Impression-3.8.0-1-anylinux-x86_64.AppImage
-curl -L -o ~/.local/bin/localsend https://github.com/localsend/localsend/releases/download/v1.18.2/LocalSend-1.18.2-linux-x86-64.AppImage
-curl -L -o ~/.local/bin/newsflash https://github.com/pkgforge-dev/NewsFlash-AppImage/releases/download/5.2.3-1%402026-10-22_1792688923/Newsflash-5.2.5-1-anylinux-x86_64.AppImage
-curl -L -o ~/.local/bin/pdfcraft https://github.com/storytold/pdfcraft/releases/download/v0.14.0/pdfcraft-0.14.0-linux-x86_64.AppImage
-curl -L -o ~/.local/bin/libreoffice-full https://appimages.libreitalia.org/LibreOffice-latest.full-x86_64.AppImage
 
 chmod u+x *
 bin-import ~/apps/
