@@ -1,6 +1,8 @@
-cp -r ~/.bashrc ~/SourceApps/
-cp -r ~/Templates/ ~/SourceApps/
-exec ~/SourceApps/neovim/backup.sh
-exec ~/SourceApps/gnome/keybindings-export.sh
+cp -r ~/.bashrc ~/Projects/SourceApps/
+cp -r ~/.emacs ~/Projects/SourceApps/
+cp -r ~/Templates/ ~/Projects/SourceApps/
 
-git add ~/SourceApps/. && git commit -m "fix" && git push
+exec ~/Projects/SourceApps/neovim/backup.sh
+exec ~/Projects/SourceApps/gnome/keybindings-export.sh
+
+git add ~/Projects/SourceApps/. && git commit -m "config backup" && git push
